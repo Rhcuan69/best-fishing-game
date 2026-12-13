@@ -1,0 +1,1 @@
+{"description":"Emberwater — a dawn-to-dusk fishing day. Static canvas game, no dependencies.","license":"MIT","name":"emberwater","private":true,"scripts":{"hand-in":"node main.ts","start":"node serve.ts"},"type":"module","version":"1.0.0"}
